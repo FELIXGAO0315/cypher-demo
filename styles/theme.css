@@ -1,0 +1,28 @@
+@import url("./tokens.css");
+* { box-sizing: border-box; }
+[hidden] { display:none !important; }
+body { margin:0; display:flex; height:100vh; height:100dvh; overflow:hidden; background:var(--ground); color:var(--text); font:14px/1.6 "Segoe UI","Microsoft YaHei UI","PingFang SC",sans-serif; }
+button, input, textarea { font:inherit; color:inherit; border:none; outline:none; background:none; }
+button { display:inline-flex; align-items:center; justify-content:center; gap:9px; cursor:pointer; padding:0; border-radius:9px; transition:color .15s,background-color .15s; }
+button:hover { color:var(--gold); background:#ffffff08; }
+button:focus-visible, [tabindex]:focus-visible, a:focus-visible { outline:2px solid var(--gold); outline-offset:2px; }
+button:disabled { cursor:default; }
+svg { width:19px; height:19px; flex:none; display:block; }
+.icon { width:34px; height:34px; color:var(--muted); flex:none; }
+h1,h2,h3,p { margin:0; }
+* { scrollbar-width:thin; scrollbar-color:#353536 transparent; }
+::selection { background:#70562f; color:white; }
+dialog { background:#191a1d; color:inherit; padding:23px; width:min(460px,92vw); max-height:80dvh; border:1px solid #363638; border-radius:18px; box-shadow:0 24px 96px #0009; }
+dialog::backdrop { background:#0009; backdrop-filter:blur(5px); }
+.dialog-top { display:flex; justify-content:space-between; align-items:center; margin-bottom:16px; }
+h2 { font-size:18px; font-weight:550; }
+#dialog-body { display:grid; gap:5px; }
+#dialog-body p { color:var(--muted); margin:3px 0 12px; overflow-wrap:anywhere; }
+#dialog-body input { border-radius:9px; padding:10px; width:100%; border:1px solid #414144; margin-bottom:7px; }
+#dialog-body input:focus { border-color:var(--gold); }
+#dialog-body button { display:flex; width:100%; padding:10px; justify-content:flex-start; text-align:left; overflow-wrap:anywhere; }
+#dialog-body button.active { background:#e7be6811; color:var(--gold); }
+#dialog-body button.active svg:last-child { margin-left:auto; }
+#dialog-body .danger { color:#f28c81; }
+#notice { position:fixed; bottom:60px; left:50%; transform:translateX(-50%); padding:8px 17px; background:#303033; border:1px solid #58585b; border-radius:15px; z-index:10; }
+@media (prefers-reduced-motion:reduce) { * { transition:none !important; animation:none !important; } }

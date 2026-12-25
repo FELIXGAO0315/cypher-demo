@@ -1,0 +1,9 @@
+<svg viewBox="0 0 360 48" xmlns="http://www.w3.org/2000/svg">
+<path fill="none" stroke="#e6c372" stroke-width="5.5" stroke-linecap="square"
+ d="M40 10 A19.5 19.5 0 1 0 40 38
+ M69 5 L84 29 99 5 M84 29 V43
+ M131 43 V5 H146 C164 5 164 30 146 30 H131
+ M193 5 V43 M223 5 V43 M193 24 H223
+ M285 5 H260 V43 H285 M260 24 H282
+ M320 43 V5 H334 C352 5 352 30 334 30 H320 M336 30 L346 43"/>
+</svg>

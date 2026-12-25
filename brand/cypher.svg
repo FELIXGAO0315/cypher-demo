@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360">
+  <circle cx="180" cy="180" r="180" fill="#0b0b0d"/>
+  <g fill="none" stroke="#e6c372" stroke-width="19" stroke-linecap="butt">
+    <path id="outer" d="M319.06 129.38 A148 148 0 1 0 319.06 230.62"/>
+    <path id="inner" d="M235.01 95.29 A101 101 0 1 0 281 180"/>
+  </g>
+  <circle id="dot" cx="180" cy="180" r="19" fill="#e6c372"/>
+</svg>

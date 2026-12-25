@@ -1,0 +1,12 @@
+:root {
+  color-scheme: dark;
+  --ground:#0b0b0d;
+  --panel:#121214;
+  --text:#f1f0eb;
+  --muted:#aaa9ad;
+  --subtle:#85848b;
+  --gold:#e6c372;
+  --line:#29292d;
+  --rail:clamp(248px,20vw,286px);
+  --column:770px;
+}
